@@ -11,33 +11,33 @@ public class statements {
         //selection statment
         //normal if
 
-        //if(b==true){
-         //System.out.println("true");
-        //}
-        //System.out.println("not true");
+        if(b==true){
+         System.out.println("true");
+        }
+        System.out.println("not true");
 
-        //switch statement
+        switch statement
 
-        //  int i=10;
-        //  switch(i){
-        //     case 1:
+         int i=10;
+         switch(i){
+            case 1:
                 
-        //         System.out.println(" i is 15");
-        //         break;
+                System.out.println(" i is 15");
+                break;
 
-        //     case 2:
-        //         System.out.println(" i is 5");
-        //         break;
-        //     case 10:
-        //          System.out.println(" i is 10");
-        //         break;
+            case 2:
+                System.out.println(" i is 5");
+                break;
+            case 10:
+                 System.out.println(" i is 10");
+                break;
 
-            //default:
+            default:
 
-            //System.out.println("none of this");
+            System.out.println("none of this");
 
 
-         //}
+         }
          while loop
 
         //  int i=1;
